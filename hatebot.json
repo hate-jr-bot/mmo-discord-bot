@@ -1,0 +1,191 @@
+{
+  "766731772720840726": {
+    "ign": "hate",
+    "xp": 670,
+    "level": 10,
+    "rank": "🥉 Bronze",
+    "coins": 18160,
+    "wins": 42,
+    "losses": 28,
+    "inventory": [
+      "Sword",
+      "Sword",
+      "Iron Shard [Rare]",
+      "Mythic Scythe [Mythic]"
+    ],
+    "clan": null,
+    "prestige": 0,
+    "quests": {
+      "kills": 0,
+      "wins": 2
+    },
+    "lastDaily": 1778673696849,
+    "weapon": "MythicScythe",
+    "cooldowns": {
+      "fight": 0,
+      "pvp": 0,
+      "boss": 1778681595384
+    },
+    "guild": null,
+    "armor": "None",
+    "class": "Warrior",
+    "lastBoss": 1778697454363,
+    "lastFight": 1778687355942,
+    "lastQueue": 0
+  },
+  "1401794434584281123": {
+    "ign": "Boba",
+    "xp": 850,
+    "level": 13,
+    "rank": "🥉 Bronze",
+    "coins": 19520,
+    "wins": 46,
+    "losses": 35,
+    "inventory": [
+      "Dragon Blade",
+      "Scrap [Common]",
+      "Katana (WEAPON DROP)",
+      "Scrap [Common]",
+      "Mythic Scythe [Mythic]"
+    ],
+    "clan": null,
+    "prestige": 0,
+    "quests": {
+      "kills": 0,
+      "wins": 0
+    },
+    "lastDaily": 1778676833317,
+    "weapon": "MythicScythe",
+    "cooldowns": {
+      "fight": 0,
+      "pvp": 0,
+      "dungeon": 1778681386305
+    },
+    "guild": null,
+    "armor": "None",
+    "class": "Warrior",
+    "lastFight": 1778687213504,
+    "lastBoss": 1778688489817,
+    "lastQueue": 0
+  },
+  "592797534653513740": {
+    "ign": "Unknown",
+    "xp": 70,
+    "level": 1,
+    "rank": "Bronze",
+    "coins": 20100,
+    "wins": 1,
+    "losses": 0,
+    "inventory": [],
+    "clan": null,
+    "prestige": 0,
+    "quests": {
+      "kills": 0,
+      "wins": 0
+    },
+    "lastDaily": 0,
+    "weapon": "Fists",
+    "lastFight": 0,
+    "lastBoss": 0
+  },
+  "1422252643073527828": {
+    "ign": "(Park Ji sung)",
+    "level": 7,
+    "xp": 180,
+    "coins": 14800,
+    "wins": 16,
+    "losses": 10,
+    "weapon": "MythicScythe",
+    "inventory": [
+      "Sword [Rare]",
+      "Iron Shard [Rare]",
+      "Iron Shard [Rare]",
+      "Scrap [Common]",
+      "Katana [Epic]",
+      "Scrap [Common]",
+      "Iron Shard [Rare]",
+      "Mystic Rune [Epic]",
+      "Katana (WEAPON DROP)",
+      "Scrap [Common]",
+      "Iron Shard [Rare]",
+      "Scrap [Common]",
+      "Katana (WEAPON DROP)",
+      "Mythic Scythe [Mythic]"
+    ],
+    "lastDaily": 0,
+    "lastFight": 1778687691611,
+    "lastBoss": 1778702138905
+  },
+  "555001136629809174": {
+    "ign": "Unknown",
+    "level": 1,
+    "xp": 0,
+    "coins": 20500,
+    "wins": 0,
+    "losses": 0,
+    "weapon": "Fists",
+    "inventory": [],
+    "lastDaily": 0,
+    "lastFight": 0,
+    "lastBoss": 0
+  },
+  "857254826630316042": {
+    "ign": "Unknown",
+    "level": 1,
+    "xp": 0,
+    "coins": 20500,
+    "wins": 0,
+    "losses": 0,
+    "weapon": "Fists",
+    "inventory": [],
+    "lastDaily": 0,
+    "lastFight": 0,
+    "lastBoss": 0
+  },
+  "1279254646870904876": {
+    "ign": "Unknown",
+    "level": 1,
+    "xp": 0,
+    "coins": 20500,
+    "wins": 0,
+    "losses": 0,
+    "weapon": "Fists",
+    "inventory": [],
+    "lastDaily": 0,
+    "lastFight": 0,
+    "lastBoss": 0
+  },
+  "1398429749058994176": {
+    "ign": "Unknown",
+    "level": 1,
+    "xp": 0,
+    "coins": 20500,
+    "wins": 0,
+    "losses": 0,
+    "weapon": "Fists",
+    "inventory": [],
+    "lastBoss": 0
+  },
+  "739086019063971841": {
+    "ign": "Unknown",
+    "level": 1,
+    "xp": 0,
+    "coins": 15500,
+    "wins": 0,
+    "losses": 0,
+    "weapon": "Fists",
+    "inventory": [],
+    "lastBoss": 0
+  },
+  "427235925387509761": {
+    "ign": "Unknown",
+    "level": 1,
+    "xp": 0,
+    "coins": 15500,
+    "wins": 0,
+    "losses": 0,
+    "weapon": "Fists",
+    "inventory": [],
+    "lastBoss": 0
+  }
+}
